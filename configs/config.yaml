@@ -1,0 +1,21 @@
+service:
+  name: auth-service
+  port: 3023
+
+db:
+  user:
+    database: "local"
+    hosts: "localhost:27017"
+    port: 27017
+    username: root
+    password: root
+    authsource: admin
+    timeout: 10s
+    connection:
+      maxidle: 2
+      maxopen: 20
+
+auth:
+  issuer: auth-service
+  timeout: 10h
+  secretKey: MySignature
