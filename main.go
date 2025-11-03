@@ -1,8 +1,8 @@
 package main
 
 import (
-	"simple-gateway/https"
-	"simple-gateway/infra"
+	"auth-service/https"
+	"auth-service/infra"
 )
 
 func init() {

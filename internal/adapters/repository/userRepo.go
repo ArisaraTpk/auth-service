@@ -4,7 +4,7 @@ import (
 	"context"
 	"time"
 
-	"simple-gateway/internal/core/ports"
+	"auth-service/internal/core/ports"
 
 	"go.mongodb.org/mongo-driver/bson"
 	"go.mongodb.org/mongo-driver/bson/primitive"

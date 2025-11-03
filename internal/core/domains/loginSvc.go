@@ -1,9 +1,9 @@
 package domains
 
 import (
+	"auth-service/middleware/errors"
 	"github.com/gin-gonic/gin"
 	"github.com/rs/zerolog"
-	"simple-gateway/middleware/errors"
 )
 
 type LoginSvc interface {

@@ -3,13 +3,13 @@ package services
 import (
 	"fmt"
 
+	"auth-service/internal/core/domains"
+	"auth-service/internal/core/ports"
+	"auth-service/middleware/errors"
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator"
 	"github.com/rs/zerolog"
 	"go.mongodb.org/mongo-driver/bson/primitive"
-	"simple-gateway/internal/core/domains"
-	"simple-gateway/internal/core/ports"
-	"simple-gateway/middleware/errors"
 )
 
 type updateUserSvc struct {

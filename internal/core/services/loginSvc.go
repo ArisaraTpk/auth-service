@@ -4,16 +4,16 @@ import (
 	"fmt"
 	"time"
 
+	"auth-service/internal/core/domains"
+	"auth-service/internal/core/ports"
+	"auth-service/middleware/auth"
+	"auth-service/middleware/errors"
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator"
 	"github.com/golang-jwt/jwt/v5"
 	"github.com/rs/zerolog"
 	"github.com/spf13/viper"
 	"golang.org/x/crypto/bcrypt"
-	"simple-gateway/internal/core/domains"
-	"simple-gateway/internal/core/ports"
-	"simple-gateway/middleware/auth"
-	"simple-gateway/middleware/errors"
 )
 
 type loginSvc struct {

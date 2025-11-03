@@ -8,12 +8,12 @@ import (
 	"syscall"
 	"time"
 
-	"simple-gateway/infra"
-	"simple-gateway/internal/adapters/handler"
-	"simple-gateway/internal/adapters/repository"
-	"simple-gateway/internal/core/services"
-	"simple-gateway/middleware/auth"
-	"simple-gateway/middleware/graceful"
+	"auth-service/infra"
+	"auth-service/internal/adapters/handler"
+	"auth-service/internal/adapters/repository"
+	"auth-service/internal/core/services"
+	"auth-service/middleware/auth"
+	"auth-service/middleware/graceful"
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator"

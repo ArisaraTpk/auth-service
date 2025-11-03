@@ -3,7 +3,7 @@ package services
 import (
 	"time"
 
-	"simple-gateway/internal/core/ports"
+	"auth-service/internal/core/ports"
 
 	cron "github.com/robfig/cron/v3"
 	"github.com/rs/zerolog"

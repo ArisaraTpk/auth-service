@@ -1,11 +1,11 @@
 package handler
 
 import (
+	"auth-service/internal/core/domains"
 	"github.com/gin-gonic/gin"
 	"github.com/rs/zerolog"
 	"net/http"
 	"os"
-	"simple-gateway/internal/core/domains"
 )
 
 type FetchUserByIdHdl interface {

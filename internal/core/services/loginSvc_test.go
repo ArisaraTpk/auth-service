@@ -5,11 +5,11 @@ import (
 	"testing"
 	"time"
 
-	"simple-gateway/internal/adapters/repository"
-	"simple-gateway/internal/core/domains"
-	"simple-gateway/internal/core/ports"
-	"simple-gateway/internal/core/services"
-	apiErrors "simple-gateway/middleware/errors"
+	"auth-service/internal/adapters/repository"
+	"auth-service/internal/core/domains"
+	"auth-service/internal/core/ports"
+	"auth-service/internal/core/services"
+	apiErrors "auth-service/middleware/errors"
 
 	"github.com/gin-gonic/gin"
 	"github.com/go-playground/validator"
@@ -176,4 +176,3 @@ func (suite *LoginTestSuite) TestTokenGenerationWithoutSecretKey() {
 	// Restore secret key for other tests
 	viper.Set("auth.secretKey", "test-secret-key-for-testing-purposes")
 }
-

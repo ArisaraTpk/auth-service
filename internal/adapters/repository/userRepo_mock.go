@@ -1,7 +1,7 @@
 package repository
 
 import (
-	"simple-gateway/internal/core/ports"
+	"auth-service/internal/core/ports"
 
 	"github.com/stretchr/testify/mock"
 	"go.mongodb.org/mongo-driver/bson/primitive"

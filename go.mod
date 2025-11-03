@@ -1,4 +1,4 @@
-module simple-gateway
+module auth-service
 
 go 1.24
 
